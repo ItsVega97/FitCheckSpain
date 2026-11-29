@@ -1,132 +1,131 @@
 {
-  "lastRun": "2026-11-29T01:05:40.106Z",
+  "lastRun": "2026-11-29T13:03:02.867Z",
   "stores": [
     {
       "store": "asos",
       "storeName": "ASOS",
-      "ok": false,
-      "dealsFound": 0,
-      "lastRun": "2026-11-29T01:05:40.106Z",
-      "error": "HTTP 403 al pedir https://www.asos.com/es/mujer/rebajas/cat/?cid=7046"
+      "ok": true,
+      "dealsFound": 137,
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "mango",
       "storeName": "Mango",
       "ok": true,
       "dealsFound": 0,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "zalando",
       "storeName": "Zalando",
       "ok": true,
-      "dealsFound": 55,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "dealsFound": 45,
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "nike",
       "storeName": "Nike",
       "ok": true,
-      "dealsFound": 116,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "dealsFound": 105,
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "puma",
       "storeName": "Puma",
       "ok": true,
       "dealsFound": 24,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "womensecret",
       "storeName": "Womensecret",
       "ok": true,
-      "dealsFound": 179,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "dealsFound": 180,
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "desigual",
       "storeName": "Desigual",
       "ok": true,
       "dealsFound": 20,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "cortefiel",
       "storeName": "Cortefiel",
       "ok": true,
-      "dealsFound": 68,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "dealsFound": 69,
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "springfield",
       "storeName": "Springfield",
       "ok": true,
       "dealsFound": 26,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "pedrodelhierro",
       "storeName": "Pedro del Hierro",
       "ok": true,
       "dealsFound": 83,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "bimani",
       "storeName": "Bimani",
       "ok": true,
       "dealsFound": 386,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "popa",
       "storeName": "Popa",
       "ok": true,
       "dealsFound": 378,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "pompeii",
       "storeName": "Pompeii",
       "ok": true,
       "dealsFound": 146,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "bluebanana",
       "storeName": "Blue Banana",
       "ok": true,
       "dealsFound": 478,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "laagam",
       "storeName": "Laagam",
       "ok": true,
       "dealsFound": 272,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "coosy",
       "storeName": "Coosy",
       "ok": true,
       "dealsFound": 74,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "scalpers",
       "storeName": "Scalpers",
       "ok": true,
       "dealsFound": 999,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     },
     {
       "store": "poete",
       "storeName": "Poete",
       "ok": true,
       "dealsFound": 61,
-      "lastRun": "2026-11-29T01:05:40.106Z"
+      "lastRun": "2026-11-29T13:03:02.867Z"
     }
   ]
 }
