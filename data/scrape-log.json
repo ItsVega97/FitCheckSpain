@@ -1,131 +1,131 @@
 {
-  "lastRun": "2026-12-26T19:58:42.219Z",
+  "lastRun": "2026-12-26T23:32:31.825Z",
   "stores": [
     {
       "store": "asos",
       "storeName": "ASOS",
       "ok": true,
       "dealsFound": 144,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "mango",
       "storeName": "Mango",
       "ok": true,
       "dealsFound": 0,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "zalando",
       "storeName": "Zalando",
       "ok": true,
-      "dealsFound": 31,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "dealsFound": 34,
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "nike",
       "storeName": "Nike",
       "ok": true,
       "dealsFound": 33,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "puma",
       "storeName": "Puma",
       "ok": true,
       "dealsFound": 24,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "womensecret",
       "storeName": "Womensecret",
       "ok": true,
       "dealsFound": 179,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "desigual",
       "storeName": "Desigual",
       "ok": true,
       "dealsFound": 39,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "cortefiel",
       "storeName": "Cortefiel",
       "ok": true,
-      "dealsFound": 73,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "dealsFound": 74,
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "springfield",
       "storeName": "Springfield",
       "ok": true,
       "dealsFound": 0,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "pedrodelhierro",
       "storeName": "Pedro del Hierro",
       "ok": true,
-      "dealsFound": 90,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "dealsFound": 91,
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "bimani",
       "storeName": "Bimani",
       "ok": true,
       "dealsFound": 0,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "popa",
       "storeName": "Popa",
       "ok": true,
       "dealsFound": 252,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "pompeii",
       "storeName": "Pompeii",
       "ok": true,
       "dealsFound": 120,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "bluebanana",
       "storeName": "Blue Banana",
       "ok": true,
       "dealsFound": 107,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "laagam",
       "storeName": "Laagam",
       "ok": true,
       "dealsFound": 213,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "coosy",
       "storeName": "Coosy",
       "ok": true,
       "dealsFound": 228,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "scalpers",
       "storeName": "Scalpers",
       "ok": true,
       "dealsFound": 285,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     },
     {
       "store": "poete",
       "storeName": "Poete",
       "ok": true,
       "dealsFound": 61,
-      "lastRun": "2026-12-26T19:58:42.219Z"
+      "lastRun": "2026-12-26T23:32:31.825Z"
     }
   ]
 }
